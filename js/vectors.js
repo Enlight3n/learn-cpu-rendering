@@ -152,10 +152,8 @@
   function setVecMode(next) {
     mode = next;
     if (btnDot && btnCross) {
-      btnDot.style.borderColor = next === 'dot' ? 'var(--cyan)' : 'var(--line-strong)';
-      btnDot.style.color = next === 'dot' ? 'var(--cyan)' : 'var(--ink)';
-      btnCross.style.borderColor = next === 'cross' ? 'var(--cyan)' : 'var(--line-strong)';
-      btnCross.style.color = next === 'cross' ? 'var(--cyan)' : 'var(--ink)';
+      btnDot.classList.toggle('active', next === 'dot');
+      btnCross.classList.toggle('active', next === 'cross');
     }
     render();
   }
@@ -256,10 +254,8 @@
 
     function setHand(left) {
       isLeftHanded = left;
-      btnLeft.style.borderColor = left ? 'var(--cyan)' : 'var(--line-strong)';
-      btnLeft.style.color = left ? 'var(--cyan)' : 'var(--ink)';
-      btnRight.style.borderColor = !left ? 'var(--coral)' : 'var(--line-strong)';
-      btnRight.style.color = !left ? 'var(--coral)' : 'var(--ink)';
+      btnLeft?.classList.toggle('active', left);
+      btnRight?.classList.toggle('active-coral', !left);
       renderHand();
     }
 

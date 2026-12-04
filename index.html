@@ -24,7 +24,10 @@
   <main>
     <p class="kicker">INTERACTIVE GRAPHICS NOTEBOOK</p>
     <h1>从 3D 世界到屏幕像素</h1>
-    <p class="lede">每条数学命题都不是孤立的公式：它们环环相扣，把一个三维模型顶点送进裁剪锥，最终落成屏幕上的像素。先拖动画布看现象，再用严格证明把直觉锁死。</p>
+    <p class="lede">从向量、矩阵到相机与透视投影，完整推导三维顶点走向屏幕坐标的每一步变换。</p>
+    <div class="hero-actions">
+      <a class="hero-cta" href="vectors.html">从第 1 章开始 →</a>
+    </div>
 
     <div class="pipeline-flow" aria-label="图形渲染管线数据流">
       <span class="flow-node active">模型空间顶点</span>
@@ -41,33 +44,29 @@
     </div>
 
     <section class="card-grid">
-      <article class="chapter-card">
+      <a class="chapter-card" href="vectors.html">
         <span class="num">CHAPTER 01 · 空间基石</span>
-        <h3><a href="vectors.html">向量、投影与左手系叉积</a></h3>
+        <h3>向量、投影与左手系叉积</h3>
         <p>点积、正交投影、叉积几何意义与左右手坐标系约定。</p>
-        <div class="used-in">核心作用 → 正交投影分量 / 相机三轴正交化 / 光照夹角</div>
-      </article>
+      </a>
 
-      <article class="chapter-card">
+      <a class="chapter-card" href="matrix.html">
         <span class="num">CHAPTER 02 · 线性变换</span>
-        <h3><a href="matrix.html">矩阵、正交求逆与法线逆转置</a></h3>
+        <h3>矩阵、正交求逆与法线逆转置</h3>
         <p>基向量映射、变换复合、正交矩阵求逆与齐次坐标法线变换。</p>
-        <div class="used-in">核心作用 → 阶段复合变换 / 正交求逆 / 世界法线保垂直</div>
-      </article>
+      </a>
 
-      <article class="chapter-card">
+      <a class="chapter-card" href="camera.html">
         <span class="num">CHAPTER 03 · 观察空间</span>
-        <h3><a href="camera.html">相机姿态、Z→X→Y 与视图矩阵</a></h3>
+        <h3>相机姿态、Z→X→Y 与视图矩阵</h3>
         <p>左手系相机初始约定、欧拉角旋转顺序与视图矩阵分块求逆。</p>
-        <div class="used-in">核心作用 → 欧拉角三轴推导 / 将世界刚体搬入观察空间</div>
-      </article>
+      </a>
 
-      <article class="chapter-card">
+      <a class="chapter-card" href="projection.html">
         <span class="num">CHAPTER 04 · 裁剪与屏幕</span>
-        <h3><a href="projection.html">透视投影、非线性深度与连续视口</a></h3>
+        <h3>透视投影、非线性深度与连续视口</h3>
         <p>视锥体几何约束、1/z 非线性深度映射、齐次裁剪与视口变换。</p>
-        <div class="used-in">核心作用 → 45° 齐次裁剪锥 / 1/z 深度分布 / 连续视口映射</div>
-      </article>
+      </a>
     </section>
   </main>
   <script defer src="js/canvas-kit.js"></script>

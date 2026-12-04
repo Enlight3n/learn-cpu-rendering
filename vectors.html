@@ -30,6 +30,7 @@
         <li><a href="#sec-dot">点积、长度与夹角</a></li>
         <li><a href="#sec-cross">叉积与平行四边形面积</a></li>
         <li><a href="#handedness">左手系、右手系与主流引擎</a></li>
+        <li><a href="#sec-hand-lab">3D 手性交互</a></li>
       </ul>
     </aside>
 
@@ -64,7 +65,7 @@
         <div class="stage-viewport">
           <div class="viewport-bar">
             <div class="presets">
-              <button class="preset-btn" id="btnModeDot" style="border-color: var(--cyan); color: var(--cyan);">模式 1：点积与垂直投影</button>
+              <button class="preset-btn active" id="btnModeDot">模式 1：点积与垂直投影</button>
               <button class="preset-btn" id="btnModeCross">模式 2：叉积与有向面积</button>
             </div>
           </div>
@@ -237,7 +238,7 @@
         </ul>
       </section>
 
-      <section class="stage">
+      <section class="stage" id="sec-hand-lab">
         <div class="controls">
           <div>
             <p class="kicker">3D 手性直观对比</p>
@@ -250,13 +251,24 @@
         <div class="stage-viewport">
           <div class="viewport-bar">
             <div class="presets">
-              <button class="preset-btn" id="btnLeftHand" style="border-color: var(--cyan); color: var(--cyan);">左手系 (+Z 朝内 / 前)</button>
+              <button class="preset-btn active" id="btnLeftHand">左手系 (+Z 朝内 / 前)</button>
               <button class="preset-btn" id="btnRightHand">右手系 (+Z 朝外)</button>
             </div>
           </div>
           <canvas id="handCanvas" width="620" height="440" aria-label="左手系与右手系 3D 可视化"></canvas>
         </div>
       </section>
+
+      <nav class="chapter-pager" aria-label="章节翻页">
+        <a href="index.html">
+          <span class="pager-dir">← 返回目录</span>
+          <span class="pager-title">Learn CPU Rendering</span>
+        </a>
+        <a class="next" href="matrix.html">
+          <span class="pager-dir">下一章 →</span>
+          <span class="pager-title">2. 矩阵与法线</span>
+        </a>
+      </nav>
     </div>
   </main>
 
