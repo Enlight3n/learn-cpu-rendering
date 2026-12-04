@@ -44,54 +44,30 @@
       <article class="chapter-card">
         <span class="num">CHAPTER 01 · 空间基石</span>
         <h3><a href="vectors.html">向量、投影与左手系叉积</a></h3>
-        <ul class="sub-toc">
-          <li><a href="vectors.html#sec-dot">点积、长度与夹角</a></li>
-          <li><a href="vectors.html#sec-cross">叉积与平行四边形面积</a></li>
-          <li><a href="vectors.html#handedness">左手系、右手系与主流引擎</a></li>
-        </ul>
+        <p>点积、正交投影、叉积几何意义与左右手坐标系约定。</p>
         <div class="used-in">核心作用 → 正交投影分量 / 相机三轴正交化 / 光照夹角</div>
       </article>
 
       <article class="chapter-card">
         <span class="num">CHAPTER 02 · 线性变换</span>
         <h3><a href="matrix.html">矩阵、正交求逆与法线逆转置</a></h3>
-        <ul class="sub-toc">
-          <li><a href="matrix.html#meaning">线性变换与矩阵乘法</a></li>
-          <li><a href="matrix.html#inverse">逆矩阵、正交与行列式</a></li>
-          <li><a href="matrix.html#homogeneous">齐次坐标与法线逆转置</a></li>
-        </ul>
+        <p>基向量映射、变换复合、正交矩阵求逆与齐次坐标法线变换。</p>
         <div class="used-in">核心作用 → 阶段复合变换 / 正交求逆 / 世界法线保垂直</div>
       </article>
 
       <article class="chapter-card">
         <span class="num">CHAPTER 03 · 观察空间</span>
         <h3><a href="camera.html">相机姿态、Z→X→Y 与视图矩阵</a></h3>
-        <ul class="sub-toc">
-          <li><a href="camera.html#convention">3.1 左手系相机约定</a></li>
-          <li><a href="camera.html#euler">3.2 左手旋转矩阵与 Z→X→Y</a></li>
-          <li><a href="camera.html#view-matrix">3.3 求解视图矩阵 V</a></li>
-        </ul>
+        <p>左手系相机初始约定、欧拉角旋转顺序与视图矩阵分块求逆。</p>
         <div class="used-in">核心作用 → 欧拉角三轴推导 / 将世界刚体搬入观察空间</div>
       </article>
 
       <article class="chapter-card">
         <span class="num">CHAPTER 04 · 裁剪与屏幕</span>
         <h3><a href="projection.html">透视投影、非线性深度与连续视口</a></h3>
-        <ul class="sub-toc">
-          <li><a href="projection.html#frustum">4.1 视口、NDC 与视锥体定义</a></li>
-          <li><a href="projection.html#xy-solve">4.2 求解横向与纵向投影</a></li>
-          <li><a href="projection.html#depth">4.3 求解深度映射 [0, 1]</a></li>
-          <li><a href="projection.html#matrix">4.4 透视矩阵与齐次裁剪</a></li>
-          <li><a href="projection.html#clip-why">4.5 为什么停在裁剪空间</a></li>
-        </ul>
+        <p>视锥体几何约束、1/z 非线性深度映射、齐次裁剪与视口变换。</p>
         <div class="used-in">核心作用 → 45° 齐次裁剪锥 / 1/z 深度分布 / 连续视口映射</div>
       </article>
-    </section>
-
-    <section class="panel">
-      <p class="kicker">COMING NEXT · 后续章节规划</p>
-      <h2>三角形光栅化与深度缓冲</h2>
-      <p>前四章把三维顶点严格映射到屏幕坐标并保留原始 <code>W</code> 后，后续章节将继续推导：重心坐标与共享边无裂缝覆盖规则、为什么属性插值必须借助 <code>1/W</code> 做透视校正，以及深度缓冲如何解决前后遮挡。</p>
     </section>
   </main>
   <script defer src="js/canvas-kit.js"></script>
